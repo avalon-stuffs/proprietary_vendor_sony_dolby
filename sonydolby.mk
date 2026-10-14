@@ -16,6 +16,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     LunarisDolby
 
+# Codec2
+PRODUCT_PACKAGES += \
+    vendor.dolby.media.c2@1.0-service
+
 # Sepolicy
 BOARD_VENDOR_SEPOLICY_DIRS += $(DOLBY_PATH)/sepolicy/vendor
 
